@@ -1,7 +1,7 @@
 # Codinate
-Версия без открытого кода с быстрым стартом и без лишних зависимостей на вашем сервере
+Версия без открытого кода с быстрым стартом, без лишних зависимостей на вашем сервере
 
-Quick start version codinate without whole source code repository
+Quick start version of codinate project without source code
 
 ---
 
