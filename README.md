@@ -1,10 +1,11 @@
 # Codinate
 Версия без открытого кода с быстрым стартом и без лишних зависимостей на вашем сервере
+
 Quick start version codinate without whole source code repository
 
 ---
 
-## Требования/Requirements
+## Требования / Requirements
 
 - [Docker](https://docs.docker.com/get-docker/) 24+
 - Docker Compose v2+
